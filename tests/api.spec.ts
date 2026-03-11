@@ -24,6 +24,8 @@ async function addPet(apiContext: any, petId: number, name?: string, status: str
     return { status_code: 400, message: "Invalid status" };
   }
 
+
+  
   if (!Array.isArray(photoUrls) || photoUrls.length === 0) {
     console.log("Invalid photoUrls list");
     return { status_code: 400, message: "Invalid photoUrls" };
